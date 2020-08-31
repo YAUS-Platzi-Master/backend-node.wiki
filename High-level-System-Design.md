@@ -1,0 +1,1 @@
+# YAUS: Yet another URL shortener
